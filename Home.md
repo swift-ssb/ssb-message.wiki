@@ -1,1 +1,5 @@
-Welcome to the ssb-message wiki!
+# Message
+
+``` swift
+public struct Message
+```
